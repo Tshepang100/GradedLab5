@@ -1,0 +1,85 @@
+/* Name:Tshepang Malinga
+    Student Number: 225215605
+    Module: DSW2A
+    Graded Lab number: GL5
+    Date: 22/04/2026 */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 20px;
+    background-color: #ffffff;
+}
+
+h1 {
+    display: inline-block;
+    border: 2px solid #000000;
+    padding: 8px 40px;
+    margin: 10px auto;
+    font-size: 28px;
+}
+
+body > p {
+    display: inline-block;
+    border: 2px solid #000000;
+    padding: 4px 15px;
+    margin: 5px auto 15px auto;
+    font-size: 16px;
+}
+
+#car-info {
+    border: 2px solid #000000;
+    padding: 15px;
+    margin: 0 auto 20px auto;
+    width: 450px;
+}
+
+#car-info h2 {
+    border: 2px solid #000000;
+    padding: 10px;
+    margin: 0 0 15px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#car-img {
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.hidden {
+    display: none;
+}
+
+#guess-ui {
+    margin: 15px auto;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#make-list {
+    font-size: 16px;
+    padding: 4px 8px;
+    margin: 0 8px;
+}
+
+#guess-btn {
+    font-size: 16px;
+    padding: 4px 12px;
+    cursor: pointer;
+}
+
+#guess-btn.disabled,
+#guess-btn:disabled {
+    background-color: #cccccc;
+    color: #666666;
+    border: 1px solid #999999;
+    cursor: not-allowed;
+}
+
+#correct,
+#total {
+    font-weight: bold;
+}
